@@ -27,6 +27,7 @@ Its development builds upon experience from **[MuliOS](https://github.com/MuliOS
 ## Development
 
 Avenor is developed with **AI-assisted development** as part of its workflow, alongside human direction, testing, and engineering decisions.
+No AI Generated Code is kept unverified and untested. Most code is written by a human.
 
 ## Our Focus
 
